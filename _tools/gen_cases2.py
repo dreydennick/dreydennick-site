@@ -20,6 +20,12 @@ CASES = [
       gallery2Label='On Stage — Expo Tel Aviv',
       gallery2=[('../assets/img/gallery/chq-live-1.jpg', 'Saverio\'s circus — live at Expo'), ('../assets/img/gallery/chq-live-3.jpg', 'The staircase conservatory — LED wall behind the cast'), ('../assets/img/gallery/chq-live-2.jpg', 'Dance on the tables'), ('../assets/img/gallery/chq-live-4.jpg', 'The great window'), ('../assets/img/gallery/chq-live-5.jpg', 'The mansion facade')],
       gallery=[('../assets/img/gallery/chq-1.jpg', 'Show curtain — Chiquititas'), ('../assets/img/gallery/chq-2.jpg', 'Buenos Aires street — Living Interior'), ('../assets/img/gallery/chq-3.jpg', ''), ('../assets/img/gallery/chq-4.jpg', ''), ('../assets/img/gallery/chq-5.jpg', 'Hogar de Niños — night'), ('../assets/img/gallery/chq-6.jpg', 'Rincón de Luz — ruined'), ('../assets/img/gallery/chq-7.jpg', 'Rincón — faded roses (state morph)'), ('../assets/img/gallery/chq-8.jpg', 'Art Nouveau flora — detail'), ('../assets/img/gallery/chq-9.jpg', 'Vertical triptych — factory, staircase, precinct')]),
+ dict(slug='exodus-yossi-harel-prize', head='EXODUS — YOSSI HAREL PRIZE', year='2026',
+      venue='Beit HaPalmach — Melavei HaShayarot Hall, Tel Aviv, Israel',
+      cat='Ceremony · video art & LED scenography',
+      local='../assets/img/exodus-hero.jpg', mode='poster',
+      galleryLabel='Concept — Stage Mock-ups', galleryLabelHe='קונספט — הדמיות במה', galleryWide=True,
+      gallery=[('../assets/img/gallery/exo-01.jpg', "The Ceremony Screen"), ('../assets/img/gallery/exo-02.jpg', "The Ceremony Screen — version C"), ('../assets/img/gallery/exo-03.jpg', "Harbour Lights"), ('../assets/img/gallery/exo-04.jpg', "Night Sea and the Lighthouse"), ('../assets/img/gallery/exo-05.jpg', "Eyes in the Dark — the children of 1947"), ('../assets/img/gallery/exo-06.jpg', "Farewell at Night"), ('../assets/img/gallery/exo-07.jpg', "A Flag Afloat"), ('../assets/img/gallery/exo-08.jpg', "Dawn on the Tel Aviv Shore"), ('../assets/img/gallery/exo-09.jpg', "On Their Backs, to the Shore"), ('../assets/img/gallery/exo-10.jpg', "The Ha’apala Mosaic — the stations"), ('../assets/img/gallery/exo-11.jpg', "The Ha’apala Mosaic — the eye"), ('../assets/img/gallery/exo-12.jpg', "The Ha’apala Mosaic — the portrait"), ('../assets/img/gallery/exo-13.jpg', "Setting Out on a Long Road"), ('../assets/img/gallery/exo-14.jpg', "The Missile Boat")]),
  dict(slug='netzach-israel', head='NETZACH ISRAEL', year='2026',
       venue='Jerusalem Theatre — Sherover Hall, Jerusalem, Israel',
       cat='Musical-Theatrical Show · LED scenography',
@@ -247,6 +253,8 @@ for i, c in enumerate(CASES):
     if c.get('gallery2'):
         body += '\n' + gallery_html(c['gallery2'], c.get('gallery2Label', 'Gallery'))
     body += '\n' + gallery_html(c.get('gallery', []), c.get('galleryLabel', 'Gallery'))
+    if c.get('galleryWide'):
+        body = body.replace('class="case__gallery"', 'class="case__gallery case__gallery--wide"')
     if c.get('extra'):
         body += '\n' + c['extra']
     mode = ' case__img--' + c['mode'] if c.get('mode') else ''

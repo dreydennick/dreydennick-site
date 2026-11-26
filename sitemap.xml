@@ -191,4 +191,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dreydennick.com/cases/netzach-israel.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://dreydennick.com/he/cases/netzach-israel.html"/>
   </url>
+  <url>
+    <loc>https://dreydennick.com/cases/exodus-yossi-harel-prize.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dreydennick.com/cases/exodus-yossi-harel-prize.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://dreydennick.com/he/cases/exodus-yossi-harel-prize.html"/>
+  </url>
+  <url>
+    <loc>https://dreydennick.com/he/cases/exodus-yossi-harel-prize.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dreydennick.com/cases/exodus-yossi-harel-prize.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://dreydennick.com/he/cases/exodus-yossi-harel-prize.html"/>
+  </url>
 </urlset>

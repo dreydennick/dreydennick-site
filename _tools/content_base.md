@@ -111,6 +111,36 @@ _Статус: сезон идёт — Impact дополним по ходу т�
 
 **Материалы (Drive):** `1qiTOpB96w9sEFOpLZyNUQBKUkBfDyTru` и `12BCK711jyPRoAxODzrGmTIHO5bePezkY` — задача: извлечь максимально эффектные иллюстрации для оформления сайта.
 
+### EXODUS — YOSSI HAREL PRIZE (Beit HaPalmach, Tel Aviv, 2026)
+`ceremony — video art & LED scenography` · Hero: стейдж-мокап 03-2 Sunrise on Deck (кадры со сцены и Impact — после церемонии)
+_Статус: церемония 29.11.2026; галерея — 14 стейдж-мокапов из Video Deck v4 (17.11.2026)._
+
+**Summary.** Exodus is the video art for the 2026 Yossi Harel Prize ceremony, held under the motto "Lighting the Way" at Beit HaPalmach in Tel Aviv. The evening honours the life's work of Yossi Harel — commander of the immigrant ships Knesset Israel, Exodus 1947 and the "Pans", which carried Holocaust survivors to the shores of Eretz Israel between 1945 and 1948. Dreyden Visual Atelier designed and produced the entire video-art content: ten scenes composed as a single journey across a thirteen-metre LED set of seven screens — a 7 × 4 m centre screen flanked by three stepped strips on each side — from the harbour lights of 1947 to the dawn on the Tel Aviv shore.
+
+**The Prize.** Founded in 2014 by the Harel family and the Palmach Generation Association, the Yossi Harel Prize has been awarded every year since 2015 to organisations, individuals and creators who carry forward the legacy of Ha'apala, Aliyah and Absorption. The 2026 laureates are the Yemin Orde pre-military academy — for leadership development and for narrowing gaps among immigrant and peripheral youth — and the Edut 710 association, for documenting and preserving filmed testimonies of October 7.
+
+**Visual Concept.** One visual language for the whole journey: a multi-layered photographic collage built from authentic photographs of 1947 and the Exodus, worked through the studio's own processing pipeline into a world of old black-and-white prints — film grain, newspaper halftone, faded copies — in which colour lives only in the light: warm amber and gold against cold blue. Every image is a paper theatre of flat cut-outs set in five layers of depth, animated in the manner of classic 1950s–70s cut-out animation: held poses that cross-dissolve rather than realistic motion, with the camera gliding between the layers.
+
+**What Makes It Unique**
+- Real history, not illustration: every frame is assembled from genuine archival photographs of the period, so the faces on the screens are the faces of the people who sailed.
+- Documentary as paper theatre: the archive is never faked into live-action realism — held poses and slow parallax keep the dignity of a photograph while letting it breathe.
+- Colour as light alone: monochrome prints lit in amber and gold against cold blue guide the eye to the heart of each image from every seat in the hall, while the gold and blue ribbons of the prize identity run across all seven screens and bind the evening into one continuous canvas.
+- The Ha'apala Mosaic: a portrait of Yossi Harel assembled from some 18,000 tiles made of the evening's own images — the whole journey resolving into a single face.
+- A typeface of its own: EXODUS ©, an analogue typeface drawn by the studio especially for the ceremony after the lettering of the prize identity.
+- Built pixel-to-pixel for the room: one 3328 × 1024 canvas mapped 1:1 onto 196 LED cabinets, delivered as a fully programmed playback project with a cue-by-cue technical rider for the operators.
+
+**The Ten Scenes.** The Ceremony Screen · Harbour Lights and Eyes in the Dark · Sunrise on Deck · Farewell at Night · A Flag Afloat · Dawn on the Tel Aviv Shore · On Their Backs, to the Shore · The Ha'apala Mosaic · Setting Out on a Long Road · The Missile Boat.
+
+**Creative Team**
+- Director: Roi Malka
+- Producer: Nuriel Shimon
+- Production Company: Amutat Rom
+- Video Art & LED Scenography: Nick Dreyden — Dreyden Visual Atelier
+- Prize Identity & Graphic Design: Emily Liberman
+- Video Playback (VJ): Shai Hamami
+
+**Ceremony.** November 29, 2026 — Melavei HaShayarot Hall, Beit HaPalmach, Tel Aviv.
+
 ### NETZACH ISRAEL (Jerusalem Theatre — Sherover Hall, 2026)
 `stage / musical-theatrical show — video design & LED scenography` · Hero: постер (кадры со сцены и Impact — после премьеры)
 _Статус: премьера 27.09.2026; галерея и Impact ждут материалов._

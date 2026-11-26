@@ -257,6 +257,7 @@ a:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
 .case__img--wide img{width:100%;height:100%;object-fit:cover;max-height:none}
 .case__gallery{columns:3 300px;column-gap:14px;margin:1.6em 0 3em}
 .case__gallery figure{margin:0 0 14px;break-inside:avoid}
+.case__gallery--wide{columns:2 460px}
 .case__gallery img{width:100%;height:auto;display:block;border:1px solid var(--hair);cursor:pointer;filter:grayscale(15%);transition:filter .4s,opacity .4s}
 .case__gallery img:hover{filter:grayscale(0)}
 .case__gallery figcaption{margin-top:8px}
