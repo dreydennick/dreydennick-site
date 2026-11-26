@@ -117,10 +117,10 @@ _Статус: церемония 29.11.2026; галерея — стейдж-м
 
 **Summary.** Exodus is the video art for the 2026 Yossi Harel Prize ceremony, "Lighting the Way", honouring the commander of the Exodus 1947. Dreyden Visual Atelier designed and produced the entire video content: ten scenes composed as one journey across a thirteen-metre, seven-screen LED set — from the harbour lights of 1947 to dawn on the Tel Aviv shore.
 
-**Visual Concept.** A multi-layered collage of authentic 1947 photographs, reworked through the studio's own pipeline into old black-and-white prints where colour lives only in the light — amber and gold against cold blue. Each scene is a paper theatre of cut-outs in five layers of depth, animated like classic 1950s–70s cut-out film: held poses, soft dissolves, the camera gliding between the layers.
+**Visual Concept.** A multi-layered collage of illustrations painted by the artist after authentic 1947 photographs and rendered as old black-and-white prints, where colour lives only in the light — amber and gold against cold blue. Each scene is a paper theatre of cut-outs in five layers of depth, animated like classic 1950s–70s cut-out film: held poses, soft dissolves, the camera gliding between the layers.
 
 **What Makes It Unique**
-- Real archive, not illustration: the faces on the screens are the faces of those who sailed.
+- Illustration drawn from the archive: every face is reworked by the artist after a genuine photograph of the period — the people on the screens are those who sailed, seen through the artist's hand.
 - Paper-theatre parallax keeps the dignity of the photograph while letting it breathe.
 - The Ha'apala Mosaic: Yossi Harel's portrait assembled from some 18,000 tiles of the evening's own images.
 - A custom analogue typeface, EXODUS ©, and one 3328 × 1024 canvas mapped pixel-to-pixel onto 196 LED cabinets.
