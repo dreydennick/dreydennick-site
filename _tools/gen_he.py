@@ -170,7 +170,8 @@ finally:
     sys.stdout = _stdout
 EN = {c['slug']: c for c in gen2.CASES}
 
-CAP_HE = {'Frau Marlene Show — Tmuna Theatre':'פראו מרלן שואו — תיאטרון תמונע','On stage':'על הבמה','Finale bow':'קידה בפינאלה','In the hall':'באולם','Promo series':'סדרת פרומו',
+CAP_HE = {'Exodus — the LED set at the ceremony':'אקסודוס — סט הלד בטקס','Yossi Harel Prize 2026 — the award on stage':'פרס יוסי הראל 2026 — הענקת הפרס על הבמה','Yossi Harel Prize 2026 — the laureate screen':'פרס יוסי הראל 2026 — מסך הזוכים','Yossi Harel Prize 2026 — laureates':'פרס יוסי הראל 2026 — הזוכים',
+ 'Frau Marlene Show — Tmuna Theatre':'פראו מרלן שואו — תיאטרון תמונע','On stage':'על הבמה','Finale bow':'קידה בפינאלה','In the hall':'באולם','Promo series':'סדרת פרומו',
  'Production still':'סטיל מההפקה','Jaffa':'יפו','In the field':'בשדה','The bar':'הבר','Julie & Jean':"ז'ולי וז'אן",
  'Home':'בית','The road':'הדרך','Fire':'אש','R.U.N. — flight':'R.U.N. — תעופה','Madonna of the road':'מדונת הדרך',
  'The dance':'הריקוד','Ensemble':'אנסמבל','Handwritten projection':'הקרנה בכתב יד','Fresco dissolve':'מעבר פרסקו',

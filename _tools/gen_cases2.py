@@ -25,6 +25,8 @@ CASES = [
       cat='Ceremony · video art & LED scenography',
       local='../assets/img/exodus-hero-v2.jpg', mode='poster',
       galleryLabel='Concept — Stage Mock-ups', galleryLabelHe='קונספט — הדמיות במה', galleryWide=True,
+      gallery2Label='At the Ceremony — Beit HaPalmach', gallery2LabelHe='בטקס — בית הפלמ״ח',
+      gallery2=[('../assets/img/gallery/exo-live-1.jpg', 'Exodus — the LED set at the ceremony'), ('../assets/img/gallery/exo-live-4.jpg', 'Yossi Harel Prize 2026 — the award on stage'), ('../assets/img/gallery/exo-live-3.jpg', 'Yossi Harel Prize 2026 — the laureate screen'), ('../assets/img/gallery/exo-live-2.jpg', 'Yossi Harel Prize 2026 — laureates')],
       gallery=[('../assets/img/gallery/exo-01.jpg', "The Ceremony Screen"), ('../assets/img/gallery/exo-03.jpg', "Harbour Lights"), ('../assets/img/gallery/exo-04.jpg', "Night Sea and the Lighthouse"), ('../assets/img/gallery/exo-05.jpg', "Eyes in the Dark — the children of 1947"), ('../assets/img/gallery/exo-15.jpg', "Sunrise on Deck"), ('../assets/img/gallery/exo-06.jpg', "Farewell at Night"), ('../assets/img/gallery/exo-07.jpg', "A Flag Afloat"), ('../assets/img/gallery/exo-08.jpg', "Dawn on the Tel Aviv Shore"), ('../assets/img/gallery/exo-09.jpg', "On Their Backs, to the Shore"), ('../assets/img/gallery/exo-10.jpg', "The Ha’apala Mosaic — the stations"), ('../assets/img/gallery/exo-11.jpg', "The Ha’apala Mosaic — the eye"), ('../assets/img/gallery/exo-12.jpg', "The Ha’apala Mosaic — the portrait"), ('../assets/img/gallery/exo-13.jpg', "Setting Out on a Long Road"), ('../assets/img/gallery/exo-14.jpg', "The Missile Boat")]),
  dict(slug='netzach-israel', head='NETZACH ISRAEL', year='2026',
       venue='Jerusalem Theatre — Sherover Hall, Jerusalem, Israel',
