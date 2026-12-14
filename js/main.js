@@ -173,21 +173,33 @@
     if (!v.paused) freeze();
     return;
   }
-  var tryPlay = function(){
+  /* only on real taps (never on scroll), never re-load the file more than once,
+     at most 4 attempts — repeated load() on every scroll event crashed the iOS tab */
+  var MAX = 4, tries = 0, busy = false, reloaded = false, done = false;
+  var tryPlay = function(gesture){
+    if (done) return;
     if (!v.paused) return cleanup();
-    if (v.readyState === 0 && v.load) v.load();
-    var p = v.play();
-    if (p && p.then) p.then(cleanup).catch(function(){});
+    if (busy) return;
+    if (tries >= MAX) return cleanup();
+    tries++; busy = true;
+    if (gesture === true && v.readyState === 0 && !reloaded && v.load){ reloaded = true; v.load(); }
+    var p;
+    try { p = v.play(); } catch (e) { busy = false; return; }
+    if (p && p.then) p.then(function(){ busy = false; cleanup(); }, function(){ busy = false; });
+    else busy = false;
   };
+  var onTap = function(){ tryPlay(true); };
+  var onVis = function(){ if (!document.hidden) tryPlay(false); };
   var cleanup = function(){
-    window.removeEventListener('touchstart', tryPlay);
-    window.removeEventListener('scroll', tryPlay);
-    document.removeEventListener('visibilitychange', tryPlay);
+    done = true;
+    window.removeEventListener('touchend', onTap);
+    window.removeEventListener('click', onTap);
+    document.removeEventListener('visibilitychange', onVis);
   };
-  tryPlay();
-  window.addEventListener('touchstart', tryPlay, {passive:true});
-  window.addEventListener('scroll', tryPlay, {passive:true});
-  document.addEventListener('visibilitychange', tryPlay);
+  tryPlay(false);
+  window.addEventListener('touchend', onTap, {passive:true});
+  window.addEventListener('click', onTap);
+  document.addEventListener('visibilitychange', onVis);
 })();
 
 
